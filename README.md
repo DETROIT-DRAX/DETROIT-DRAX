@@ -51,3 +51,58 @@ First-year B.Tech CSE (Data Science) student interested in technology, programmi
 </table>
 
 <hr>
+<div align="center">
+
+<h2>🚀 MY PROJECTS</h2>
+
+<p>Things I've built while learning and exploring technology.</p>
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🍔 ZOMATO CLONE</h3>
+
+A food discovery website built using HTML and CSS.
+
+<b>Tech:</b> HTML • CSS
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>💀 THE SECRET HACKER</h3>
+
+A cybersecurity-themed website with learning pages and a signup form.
+
+<b>Tech:</b> HTML • CSS
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>🔐 FILE ACCESS CONTROL</h3>
+
+A Windows 11 mini-project exploring file permissions and access control.
+
+<b>Tech:</b> Windows 11 • NTFS Permissions
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>🌐 PERSONAL PORTFOLIO</h3>
+
+A personal website showcasing my profile and projects.
+
+<b>Tech:</b> HTML • CSS
+
+</td>
+</tr>
+</table>
+
+<hr>
