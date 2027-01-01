@@ -118,3 +118,21 @@ A personal website showcasing my profile and projects.
 
 <hr>
 
+<div align="center">
+
+<h2>🌐 CONNECT WITH ME</h2>
+
+<a href="https://github.com/DETROIT-DRAX">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00ff41" alt="GitHub">
+</a>
+
+<a href="https://www.linkedin.com/in/vismai-chandran-539040392/">
+<img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00ff41" alt="LinkedIn">
+</a>
+
+<br><br>
+
+<h3>⚡ DREAM • CODE • BUILD • REPEAT ⚡</h3>
+
+</div>
+
