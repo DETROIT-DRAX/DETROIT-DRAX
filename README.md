@@ -98,8 +98,7 @@ Anime-inspired personal portfolio website.
 - [ ] Explore Data Science
 - [ ] Build more meaningful projects
 
-\</td>
-\<td align="center" width="40%">
+\</td> \<td align="center" width="40%">
 
 **LEVEL UP**
 
