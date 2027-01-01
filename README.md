@@ -106,3 +106,15 @@ A personal website showcasing my profile and projects.
 </table>
 
 <hr>
+<div align="center">
+
+<h2>📊 GITHUB STATS</h2>
+
+<img src="https://github-stats-extended.vercel.app/api?username=DETROIT-DRAX&show_icons=true&theme=chartreuse-dark&hide_border=true" width="49%" alt="GitHub Stats">
+
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=DETROIT-DRAX&layout=compact&theme=chartreuse-dark&hide_border=true" width="41%" alt="Top Languages">
+
+</div>
+
+<hr>
+
